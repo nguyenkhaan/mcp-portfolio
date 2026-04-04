@@ -1,36 +1,67 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Cloud Engineer Portfolio
 
-## Getting Started
+[![Next.js](https://img.shields.io/badge/Next.js-16.2-black?logo=next.js&logoColor=white)](https://nextjs.org/)
+[![React](https://img.shields.io/badge/React-19.2-61DAFB?logo=react&logoColor=black)](https://react.dev/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4.x-38B2AC?logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
 
-First, run the development server:
+## Overview
+
+Production-oriented portfolio site for a cloud engineer, implemented from the [Figma Make design](https://www.figma.com/make/KQHYP1UenRxco0iOLJejCR/Portfolio-Website-for-Cloud-Engineer--Community-?p=f&t=oZdaGADWj8lVPliR-0) using the **Next.js App Router**, **TypeScript**, and **Tailwind CSS v4**. It includes a single-page marketing layout (hero, about, skills, projects, contact), a dedicated **About** route, and **project case-study** pages with static generation for performance and SEO.
+
+## Tech stack
+
+- **Framework:** Next.js 16 (App Router, React Compiler enabled)
+- **UI:** Tailwind CSS 4, Motion (animations), Radix Slot (button composition)
+- **Icons:** Lucide React (UI icons) plus inline SVG brand marks where Lucide no longer ships them
+- **Tooling:** TypeScript, ESLint (`eslint-config-next`)
+
+## Prerequisites
+
+- **Node.js** 20+ recommended (aligned with `@types/node` in the project)
+- **npm** (or compatible package manager)
+
+## Setup & installation
+
+```bash
+git clone <your-repo-url>
+cd mcp
+npm install
+```
+
+### Environment
+
+Optional — set the public site URL for accurate metadata (Open Graph, canonical URLs):
+
+```bash
+# .env.local
+NEXT_PUBLIC_SITE_URL=https://your-domain.com
+```
+
+If omitted, metadata falls back to `http://localhost:3000`.
+
+## Development
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000). The root path `/` redirects to `/home`.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Build & production
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+npm start
+```
 
-## Learn More
+- **Lint:** `npm run lint`
+- **API sample:** `GET /api/example` returns a small JSON payload
 
-To learn more about Next.js, take a look at the following resources:
+## Project structure
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+The app follows the repository’s required `src/` layout: `app/` routes (including grouped routes under `(routes)`), `components/` (ui + layout), `features/` (portfolio + example module scaffolding), `constants/`, `types/`, `lib/`, `styles/`, and placeholders for `hooks/`, `services/`, `store/`, and `assets/`.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## License
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Private project (`"private": true` in `package.json`). Adjust as needed for your deployment.
